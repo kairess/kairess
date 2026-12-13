@@ -27,6 +27,7 @@ I❤️ code, Python and anything **CREATIVE**✨
 
 ## Publications & Presentations
 
+- Multimodal Deep Learning of T2 Dixon MRI and MR Sialography to Predict Anti-Ro Positivity and Focus Score<br>in Sjögren Disease - [제2회 강남세브란스 Research Fair](https://medicine.yonsei.ac.kr/news/press/report.do?mode=view&articleNo=131559) (Dec 2026 · Poster presentation)
 - From Detection to Knowledge: Hybrid Object Detection, Language, and Vision-Language Modeling for P&ID Knowledge Graph Construction - [AI4Sci Korea 2026](https://ai4scikorea.org) (Sep 2026 · Oral presentation)
 - What an atlas-fitted connectome can and cannot do: evolutionary search over interneuron stimulation in a whole-body C. elegans model (Sep 2026 · [preprint](https://doi.org/10.64898/2026.09.06.749731))
 - Region-Wise Intensity Modulation for Cross-Sequence Cerebral Microbleed Detection on T2*-GRE and SWI - [ICMRI 2026](https://icmri.ksmrm.org/2026m) (Aug 2026 · Oral presentation)
